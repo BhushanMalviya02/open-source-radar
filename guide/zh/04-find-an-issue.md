@@ -4,7 +4,7 @@
 
 ## 去哪里找
 
-- **本仓库的[问题索引](../../issues/README.md)**和[网站](https://radar.tanbirramim.com/)：这里汇总了带有新手标签的开放 issue，并且已经过滤掉了已有指派人（assignee）或已关联开放 Pull Request 的 issue。
+- **本仓库的[问题索引](../../issues/README.md)** 和[网站](https://radar.tanbirramim.com/)：这里汇总了带有新手标签的开放 issue，并且已经过滤掉了已有指派人（assignee）或已关联开放 Pull Request 的 issue。
 - **项目自身的 issue 列表**，按其新手标签进行筛选。
 - **GitHub 搜索**，例如：
 
@@ -32,7 +32,7 @@ is:issue is:open no:assignee -linked:pr label:"good first issue" language:python
 
 1. **Assignees（指派人）。** 如果已经指派了某人，说明这个 issue 已经被认领了。
 2. **关联的 Pull Request。** 查看右侧边栏（"Development"）以及时间线中来自 PR 的 "linked a pull request" 或 "mentioned this issue" 事件。如果有开放的 PR，说明已经有人在做；如果是已关闭但未合并的 PR，可能意味着该方案被拒绝了，可以点进去看看原因。
-3. **评论区。** 留意类似 "I'd like to work on this" 或 "working on it" 的评论。如果认领时间比较近（比如最近几周）且对方没有失联，建议换一个 issue。
+3. **评论区。** 留意类似 "I'd like to work on this" 或 "working on it" 的评论。如果认领时间比较近（比如最近两周左右）且对方没有失联，建议换一个 issue。
 4. **在开放的 Pull Request 中搜索**该 issue 编号或标题中的关键词。并不是每个 PR 都会正确关联对应的 issue。
 
 如果认领时间已经很久，而且对方一直没有动静，通常可以礼貌地问一句："Hi @name, are you still working on this? If not, I'd be happy to pick it up."（你好 @name，你还在做这个吗？如果没有的话，我很乐意接手。）然后等几天看回复。
@@ -62,6 +62,6 @@ is:issue is:open no:assignee -linked:pr label:"good first issue" language:python
 - [ ] 没有指派人，没有关联的开放 PR，评论区近期也没有人认领。
 - [ ] 我能用一句话说清楚预期的正确行为。
 - [ ] 我已经复现了问题，或者明确知道改动应该加在哪里。
-- [ ] 维护者没有还在争论实现方案。
+- [ ] 维护者对实现方案已经没有争论。
 
 下一步：[一步步提交你的第一个 Pull Request](../05-first-pull-request.md)（英文）
