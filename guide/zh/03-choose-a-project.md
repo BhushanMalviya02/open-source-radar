@@ -58,4 +58,4 @@ https://github.com/OWNER/REPO/pulls?q=is:pr+is:merged+-author:app/dependabot+sor
 - [ ] 该项目有贡献指南，并且我已经阅读过。
 - [ ] 我可以在本地构建并运行该项目（第 5 章将介绍相关内容）。
 
-下一步：[寻找一个你能够完成的 Issue](../04-find-an-issue.md)（英文）
+下一步：[找到一个你能完成的 issue](04-find-an-issue.md)
